@@ -1,0 +1,36 @@
+running develop
+Removing /home/gnoes_/vitamin_d_ws/install/vitamin_d/lib/python3.10/site-packages/vitamin-d.egg-link (link to .)
+running egg_info
+writing ../../build/vitamin_d/vitamin_d.egg-info/PKG-INFO
+writing dependency_links to ../../build/vitamin_d/vitamin_d.egg-info/dependency_links.txt
+writing entry points to ../../build/vitamin_d/vitamin_d.egg-info/entry_points.txt
+writing requirements to ../../build/vitamin_d/vitamin_d.egg-info/requires.txt
+writing top-level names to ../../build/vitamin_d/vitamin_d.egg-info/top_level.txt
+reading manifest file '../../build/vitamin_d/vitamin_d.egg-info/SOURCES.txt'
+writing manifest file '../../build/vitamin_d/vitamin_d.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /home/gnoes_/vitamin_d_ws/build/vitamin_d/build
+creating /home/gnoes_/vitamin_d_ws/build/vitamin_d/build/lib
+creating /home/gnoes_/vitamin_d_ws/build/vitamin_d/build/lib/vitamin_d
+copying vitamin_d/pub_gaze_error_node.py -> /home/gnoes_/vitamin_d_ws/build/vitamin_d/build/lib/vitamin_d
+copying vitamin_d/gaze_error_node.py -> /home/gnoes_/vitamin_d_ws/build/vitamin_d/build/lib/vitamin_d
+copying vitamin_d/__init__.py -> /home/gnoes_/vitamin_d_ws/build/vitamin_d/build/lib/vitamin_d
+running install
+running install_lib
+creating /home/gnoes_/vitamin_d_ws/install/vitamin_d/lib/python3.10/site-packages/vitamin_d
+copying /home/gnoes_/vitamin_d_ws/build/vitamin_d/build/lib/vitamin_d/pub_gaze_error_node.py -> /home/gnoes_/vitamin_d_ws/install/vitamin_d/lib/python3.10/site-packages/vitamin_d
+copying /home/gnoes_/vitamin_d_ws/build/vitamin_d/build/lib/vitamin_d/gaze_error_node.py -> /home/gnoes_/vitamin_d_ws/install/vitamin_d/lib/python3.10/site-packages/vitamin_d
+copying /home/gnoes_/vitamin_d_ws/build/vitamin_d/build/lib/vitamin_d/__init__.py -> /home/gnoes_/vitamin_d_ws/install/vitamin_d/lib/python3.10/site-packages/vitamin_d
+byte-compiling /home/gnoes_/vitamin_d_ws/install/vitamin_d/lib/python3.10/site-packages/vitamin_d/pub_gaze_error_node.py to pub_gaze_error_node.cpython-310.pyc
+byte-compiling /home/gnoes_/vitamin_d_ws/install/vitamin_d/lib/python3.10/site-packages/vitamin_d/gaze_error_node.py to gaze_error_node.cpython-310.pyc
+byte-compiling /home/gnoes_/vitamin_d_ws/install/vitamin_d/lib/python3.10/site-packages/vitamin_d/__init__.py to __init__.cpython-310.pyc
+running install_data
+copying resource/vitamin_d -> /home/gnoes_/vitamin_d_ws/install/vitamin_d/share/ament_index/resource_index/packages
+copying package.xml -> /home/gnoes_/vitamin_d_ws/install/vitamin_d/share/vitamin_d
+running install_egg_info
+Copying ../../build/vitamin_d/vitamin_d.egg-info to /home/gnoes_/vitamin_d_ws/install/vitamin_d/lib/python3.10/site-packages/vitamin_d-0.0.0-py3.10.egg-info
+running install_scripts
+Installing pub_gaze_error_node script to /home/gnoes_/vitamin_d_ws/install/vitamin_d/lib/vitamin_d
+Installing vitamin_d_node script to /home/gnoes_/vitamin_d_ws/install/vitamin_d/lib/vitamin_d
+writing list of installed files to '/home/gnoes_/vitamin_d_ws/build/vitamin_d/install.log'

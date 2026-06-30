@@ -1,0 +1,17 @@
+[0.362s] Invoking command in '/home/gnoes_/vitamin_d_ws/build/vitamin_d': CONDA_PROMPT_MODIFIER=(base) PS1=(vitamin_d) PYTHONPATH=/home/gnoes_/vitamin_d_ws/build/vitamin_d/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/gnoes_/vitamin_d_ws/install/vitamin_d/lib/python3.10/site-packages:${PYTHONPATH} VIRTUAL_ENV_PROMPT=(vitamin_d) /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/gnoes_/vitamin_d_ws/build/vitamin_d/build --no-deps symlink_data
+[0.511s] running develop
+[0.592s] running egg_info
+[0.592s] writing vitamin_d.egg-info/PKG-INFO
+[0.592s] writing dependency_links to vitamin_d.egg-info/dependency_links.txt
+[0.593s] writing entry points to vitamin_d.egg-info/entry_points.txt
+[0.593s] writing requirements to vitamin_d.egg-info/requires.txt
+[0.593s] writing top-level names to vitamin_d.egg-info/top_level.txt
+[0.593s] reading manifest file 'vitamin_d.egg-info/SOURCES.txt'
+[0.594s] writing manifest file 'vitamin_d.egg-info/SOURCES.txt'
+[0.595s] running build_ext
+[0.595s] Creating /home/gnoes_/vitamin_d_ws/install/vitamin_d/lib/python3.10/site-packages/vitamin-d.egg-link (link to .)
+[0.595s] Installing vitamin_d_node script to /home/gnoes_/vitamin_d_ws/install/vitamin_d/lib/vitamin_d
+[0.595s] 
+[0.595s] Installed /home/gnoes_/vitamin_d_ws/build/vitamin_d
+[0.595s] running symlink_data
+[0.611s] Invoked command in '/home/gnoes_/vitamin_d_ws/build/vitamin_d' returned '0': CONDA_PROMPT_MODIFIER=(base) PS1=(vitamin_d) PYTHONPATH=/home/gnoes_/vitamin_d_ws/build/vitamin_d/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/gnoes_/vitamin_d_ws/install/vitamin_d/lib/python3.10/site-packages:${PYTHONPATH} VIRTUAL_ENV_PROMPT=(vitamin_d) /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/gnoes_/vitamin_d_ws/build/vitamin_d/build --no-deps symlink_data

@@ -1,0 +1,11 @@
+colcon build
+source install/setup.bash
+
+source /home/gnoes_/vitamin_d_ws/vitamin_d/bin/activate && source /opt/ros/humble/setup.bash && source /home/gnoes_/vitamin_d_ws/install/setup.bash && python /home/gnoes_/vitamin_d_ws/src/vitamin_d/vitamin_d/gaze_error_node.py --print-error
+
+ros2 run vitamin_d pub_gaze_error_node -- --view-video http://192.168.1.188:8000/video_feed --print-error
+
+source /home/gnoes_/vitamin_d_ws/vitamin_d/bin/activate
+source /opt/ros/humble/setup.bash
+source /home/gnoes_/vitamin_d_ws/install/setup.bash
+ros2 run vitamin_d pub_gaze_error_node -- --view-video http://192.168.137.149:8000/video_feed --print-error

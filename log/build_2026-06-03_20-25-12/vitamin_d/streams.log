@@ -1,0 +1,40 @@
+[0.372s] Invoking command in '/home/gnoes_/vitamin_d_ws/build/vitamin_d': CONDA_PROMPT_MODIFIER=(base) PS1=(vitamin_d) (vitamin_d) (vitamin_d) (vitamin_d) (vitamin_d) (vitamin_d) (vitamin_d) (vitamin_d) (vitamin_d) (vitamin_d) PYTHONPATH=/home/gnoes_/vitamin_d_ws/build/vitamin_d/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/gnoes_/vitamin_d_ws/install/vitamin_d/lib/python3.10/site-packages:${PYTHONPATH} VIRTUAL_ENV_PROMPT=(vitamin_d) /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --uninstall --editable --build-directory /home/gnoes_/vitamin_d_ws/build/vitamin_d/build
+[0.526s] running develop
+[0.610s] Removing /home/gnoes_/vitamin_d_ws/install/vitamin_d/lib/python3.10/site-packages/vitamin-d.egg-link (link to .)
+[0.628s] Invoked command in '/home/gnoes_/vitamin_d_ws/build/vitamin_d' returned '0': CONDA_PROMPT_MODIFIER=(base) PS1=(vitamin_d) (vitamin_d) (vitamin_d) (vitamin_d) (vitamin_d) (vitamin_d) (vitamin_d) (vitamin_d) (vitamin_d) (vitamin_d) PYTHONPATH=/home/gnoes_/vitamin_d_ws/build/vitamin_d/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/gnoes_/vitamin_d_ws/install/vitamin_d/lib/python3.10/site-packages:${PYTHONPATH} VIRTUAL_ENV_PROMPT=(vitamin_d) /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --uninstall --editable --build-directory /home/gnoes_/vitamin_d_ws/build/vitamin_d/build
+[0.629s] Invoking command in '/home/gnoes_/vitamin_d_ws/src/vitamin_d': CONDA_PROMPT_MODIFIER=(base) PS1=(vitamin_d) (vitamin_d) (vitamin_d) (vitamin_d) (vitamin_d) (vitamin_d) (vitamin_d) (vitamin_d) (vitamin_d) (vitamin_d) PYTHONPATH=/home/gnoes_/vitamin_d_ws/build/vitamin_d/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/gnoes_/vitamin_d_ws/install/vitamin_d/lib/python3.10/site-packages:${PYTHONPATH} VIRTUAL_ENV_PROMPT=(vitamin_d) /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/vitamin_d build --build-base /home/gnoes_/vitamin_d_ws/build/vitamin_d/build install --record /home/gnoes_/vitamin_d_ws/build/vitamin_d/install.log --single-version-externally-managed install_data --force
+[0.769s] running egg_info
+[0.769s] writing ../../build/vitamin_d/vitamin_d.egg-info/PKG-INFO
+[0.769s] writing dependency_links to ../../build/vitamin_d/vitamin_d.egg-info/dependency_links.txt
+[0.769s] writing entry points to ../../build/vitamin_d/vitamin_d.egg-info/entry_points.txt
+[0.769s] writing requirements to ../../build/vitamin_d/vitamin_d.egg-info/requires.txt
+[0.769s] writing top-level names to ../../build/vitamin_d/vitamin_d.egg-info/top_level.txt
+[0.770s] reading manifest file '../../build/vitamin_d/vitamin_d.egg-info/SOURCES.txt'
+[0.771s] writing manifest file '../../build/vitamin_d/vitamin_d.egg-info/SOURCES.txt'
+[0.771s] running build
+[0.771s] running build_py
+[0.771s] creating /home/gnoes_/vitamin_d_ws/build/vitamin_d/build
+[0.771s] creating /home/gnoes_/vitamin_d_ws/build/vitamin_d/build/lib
+[0.771s] creating /home/gnoes_/vitamin_d_ws/build/vitamin_d/build/lib/vitamin_d
+[0.771s] copying vitamin_d/pub_gaze_error_node.py -> /home/gnoes_/vitamin_d_ws/build/vitamin_d/build/lib/vitamin_d
+[0.771s] copying vitamin_d/gaze_error_node.py -> /home/gnoes_/vitamin_d_ws/build/vitamin_d/build/lib/vitamin_d
+[0.771s] copying vitamin_d/__init__.py -> /home/gnoes_/vitamin_d_ws/build/vitamin_d/build/lib/vitamin_d
+[0.772s] running install
+[0.772s] running install_lib
+[0.772s] creating /home/gnoes_/vitamin_d_ws/install/vitamin_d/lib/python3.10/site-packages/vitamin_d
+[0.772s] copying /home/gnoes_/vitamin_d_ws/build/vitamin_d/build/lib/vitamin_d/pub_gaze_error_node.py -> /home/gnoes_/vitamin_d_ws/install/vitamin_d/lib/python3.10/site-packages/vitamin_d
+[0.772s] copying /home/gnoes_/vitamin_d_ws/build/vitamin_d/build/lib/vitamin_d/gaze_error_node.py -> /home/gnoes_/vitamin_d_ws/install/vitamin_d/lib/python3.10/site-packages/vitamin_d
+[0.772s] copying /home/gnoes_/vitamin_d_ws/build/vitamin_d/build/lib/vitamin_d/__init__.py -> /home/gnoes_/vitamin_d_ws/install/vitamin_d/lib/python3.10/site-packages/vitamin_d
+[0.772s] byte-compiling /home/gnoes_/vitamin_d_ws/install/vitamin_d/lib/python3.10/site-packages/vitamin_d/pub_gaze_error_node.py to pub_gaze_error_node.cpython-310.pyc
+[0.776s] byte-compiling /home/gnoes_/vitamin_d_ws/install/vitamin_d/lib/python3.10/site-packages/vitamin_d/gaze_error_node.py to gaze_error_node.cpython-310.pyc
+[0.778s] byte-compiling /home/gnoes_/vitamin_d_ws/install/vitamin_d/lib/python3.10/site-packages/vitamin_d/__init__.py to __init__.cpython-310.pyc
+[0.778s] running install_data
+[0.778s] copying resource/vitamin_d -> /home/gnoes_/vitamin_d_ws/install/vitamin_d/share/ament_index/resource_index/packages
+[0.778s] copying package.xml -> /home/gnoes_/vitamin_d_ws/install/vitamin_d/share/vitamin_d
+[0.778s] running install_egg_info
+[0.779s] Copying ../../build/vitamin_d/vitamin_d.egg-info to /home/gnoes_/vitamin_d_ws/install/vitamin_d/lib/python3.10/site-packages/vitamin_d-0.0.0-py3.10.egg-info
+[0.780s] running install_scripts
+[0.794s] Installing pub_gaze_error_node script to /home/gnoes_/vitamin_d_ws/install/vitamin_d/bin
+[0.794s] Installing vitamin_d_node script to /home/gnoes_/vitamin_d_ws/install/vitamin_d/bin
+[0.794s] writing list of installed files to '/home/gnoes_/vitamin_d_ws/build/vitamin_d/install.log'
+[0.808s] Invoked command in '/home/gnoes_/vitamin_d_ws/src/vitamin_d' returned '0': CONDA_PROMPT_MODIFIER=(base) PS1=(vitamin_d) (vitamin_d) (vitamin_d) (vitamin_d) (vitamin_d) (vitamin_d) (vitamin_d) (vitamin_d) (vitamin_d) (vitamin_d) PYTHONPATH=/home/gnoes_/vitamin_d_ws/build/vitamin_d/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/gnoes_/vitamin_d_ws/install/vitamin_d/lib/python3.10/site-packages:${PYTHONPATH} VIRTUAL_ENV_PROMPT=(vitamin_d) /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/vitamin_d build --build-base /home/gnoes_/vitamin_d_ws/build/vitamin_d/build install --record /home/gnoes_/vitamin_d_ws/build/vitamin_d/install.log --single-version-externally-managed install_data --force

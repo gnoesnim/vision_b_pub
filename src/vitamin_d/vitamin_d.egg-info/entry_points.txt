@@ -1,0 +1,4 @@
+[console_scripts]
+pub_gaze_error_node = vitamin_d.pub_gaze_error_node:main
+vitamin_d_node = vitamin_d.vitamin_d_node:main
+

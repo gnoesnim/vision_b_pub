@@ -1,0 +1,16 @@
+running develop
+running egg_info
+writing vitamin_d.egg-info/PKG-INFO
+writing dependency_links to vitamin_d.egg-info/dependency_links.txt
+writing entry points to vitamin_d.egg-info/entry_points.txt
+writing requirements to vitamin_d.egg-info/requires.txt
+writing top-level names to vitamin_d.egg-info/top_level.txt
+reading manifest file 'vitamin_d.egg-info/SOURCES.txt'
+writing manifest file 'vitamin_d.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/gnoes_/vitamin_d_ws/install/vitamin_d/lib/python3.10/site-packages/vitamin-d.egg-link (link to .)
+Installing manual_gaze_error_node script to /home/gnoes_/vitamin_d_ws/install/vitamin_d/lib/vitamin_d
+Installing vitamin_d_node script to /home/gnoes_/vitamin_d_ws/install/vitamin_d/lib/vitamin_d
+
+Installed /home/gnoes_/vitamin_d_ws/build/vitamin_d
+running symlink_data
